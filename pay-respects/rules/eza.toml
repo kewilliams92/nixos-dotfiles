@@ -1,0 +1,123 @@
+# eza.toml
+command = "eza"
+
+[[match_err]]
+pattern = [
+    "no such file or directory"
+]
+suggest = [
+'''
+# List current directory instead
+eza
+''',
+'''
+# Search for similar files/directories
+find . -iname "*{{command[1]}}*" -maxdepth 2
+''',
+'''
+# Check parent directory
+eza ../
+''',
+'''
+# Create the directory if that's what you meant
+mkdir -p {{command[1]}} && eza {{command[1]}}
+'''
+]
+
+[[match_err]]
+pattern = [
+    "permission denied"
+]
+suggest = [
+'''
+# Try with sudo
+sudo eza {{command[1:]}}
+''',
+'''
+# Check permissions of parent directory
+eza -la "$(dirname {{command[1]}})"
+''',
+'''
+# List with long format to see permissions
+eza -la {{command[1]}}
+'''
+]
+
+[[match_err]]
+pattern = [
+    "invalid option",
+    "unrecognized option"
+]
+suggest = [
+'''
+# Check eza help for valid options
+eza --help
+''',
+'''
+# Try equivalent ls option instead
+ls {{command[1:]}}
+''',
+'''
+# Common eza options: -l (long), -a (all), -T (tree), -g (git), --icons
+eza {{typo[1](-l, -a, -T, -g, --long, --all, --tree, --git, --icons, --color=always, --group-directories-first)}} {{command[2:]}}
+'''
+]
+
+[[match_err]]
+pattern = [
+    "command not found"
+]
+suggest = [
+'''
+# Fall back to regular ls
+ls {{command[1:]}}
+''',
+'''
+# Install eza
+cargo install eza
+''',
+'''
+# Install via package manager
+sudo apt install eza
+'''
+]
+
+# Handle common ls-style usage patterns
+[[match_err]]
+pattern = [
+    "cannot access"
+]
+suggest = [
+'''
+# Check if file exists with different case
+find . -iname "*{{cmd::([^/]+)$}}*" -maxdepth 2
+''',
+'''
+# List current directory
+eza -la
+''',
+'''
+# Search in subdirectories
+find . -name "*{{cmd::([^/]+)$}}*" -type f
+'''
+]
+
+# Handle when users try ls-specific options that don't exist in eza
+[[match_err]]
+pattern = [
+    "unknown flag"
+]
+suggest = [
+'''
+# Try with ls instead
+ls {{command[1:]}}
+''',
+'''
+# Convert to eza equivalent
+eza {{select[1](--long, --all, --tree, --git, --icons, --color=always, --group-directories-first, --time-style=long-iso)}} {{command[2:]}}
+''',
+'''
+# See eza help for available options
+eza --help | grep -A 20 "OPTIONS"
+'''
+]

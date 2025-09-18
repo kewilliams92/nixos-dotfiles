@@ -1,0 +1,171 @@
+# _PR_GENERAL.toml
+# This file is always parsed for any command - NO command= line needed here
+
+[[match_err]]
+pattern = [
+    "command not found"
+]
+suggest = [
+'''
+{{typo[0](path)}}
+'''
+]
+
+# Git shortcuts - these will work for any git-related typos
+[[match_err]]
+pattern = [
+    "command not found"
+]
+suggest = [
+'''
+#[cmd_contains(gitadd)]
+git add {{command[1:]}}
+''',
+'''
+#[cmd_contains(gitadd)]
+git add .
+'''
+]
+
+[[match_err]]
+pattern = [
+    "command not found"
+]
+suggest = [
+'''
+#[cmd_contains(gitcommit)]
+git commit {{command[1:]}}
+''',
+'''
+#[cmd_contains(gitcommit)]
+git commit -m "{{command[1:]}}"
+'''
+]
+
+[[match_err]]
+pattern = [
+    "command not found"
+]
+suggest = [
+'''
+#[cmd_contains(gitstatus)]
+git status {{command[1:]}}
+'''
+]
+
+[[match_err]]
+pattern = [
+    "command not found"
+]
+suggest = [
+'''
+#[cmd_contains(gitpush)]
+git push {{command[1:]}}
+'''
+]
+
+[[match_err]]
+pattern = [
+    "command not found"
+]
+suggest = [
+'''
+#[cmd_contains(gitpull)]
+git pull {{command[1:]}}
+'''
+]
+
+# Handle git command typos more broadly
+[[match_err]]
+pattern = [
+    "command not found"
+]
+suggest = [
+'''
+#[cmd_contains(git)]
+git {{typo[1](add, commit, push, pull, status, branch, checkout, merge, rebase, log, diff, show, reset, stash, tag, clone, init, remote, fetch, config)}} {{command[2:]}}
+'''
+]
+
+# Zoxide-specific rules
+[[match_err]]
+pattern = [
+    "no match found"
+]
+suggest = [
+'''
+#[cmd_contains(__zoxide_z)]
+mkdir -p {{command[1]}} && cd {{command[1]}} && zoxide add {{command[1]}}
+''',
+'''
+#[cmd_contains(__zoxide_z)]
+zoxide query -l | grep -i {{cmd::([^/]+)$}}
+'''
+]
+
+# General "no such file or directory" handling
+[[match_err]]
+pattern = [
+    "no such file or directory"
+]
+suggest = [
+'''
+#[cmd_contains(cd)]
+mkdir -p {{command[1]}} && cd {{command[1]}}
+''',
+'''
+#[cmd_contains(cd)]
+find . -maxdepth 3 -type d -iname "*{{cmd::([^/]+)$}}*" 2>/dev/null | head -5
+''',
+'''
+# Check if file exists with different case
+find . -maxdepth 2 -iname "*{{command[1]}}*" 2>/dev/null | head -5
+''',
+'''
+# List current directory
+ls -la
+'''
+]
+
+# Handle file operations on non-existent files
+[[match_err]]
+pattern = [
+    "no such file or directory"
+]
+suggest = [
+'''
+#[cmd_contains(cat)]
+# Create the file first?
+touch {{command[1]}}
+''',
+'''
+#[cmd_contains(vim), cmd_contains(nvim), cmd_contains(nano)]
+# File will be created when you save
+{{command}}
+''',
+'''
+#[cmd_contains(cp)]
+# Check if source file exists with different case
+find . -maxdepth 2 -iname "*{{cmd::(\S+)}}*" 2>/dev/null
+'''
+]
+
+# Handle "not a directory" errors for various commands
+[[match_err]]
+pattern = [
+    "not a directory"
+]
+suggest = [
+'''
+#[cmd_contains(cd)]
+# Navigate to parent directory instead
+cd "$(dirname {{command[1]}})"
+''',
+'''
+# Check what this path actually is
+file {{command[1]}}
+''',
+'''
+ls -la {{command[1]}}
+'''
+]

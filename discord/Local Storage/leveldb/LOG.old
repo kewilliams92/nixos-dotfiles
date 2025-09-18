@@ -1,0 +1,57 @@
+2025/09/17-14:34:38.993 b11 Reusing MANIFEST /home/kw92/.config/discord/Local Storage/leveldb/MANIFEST-000001
+2025/09/17-14:34:39.007 b11 Recovering log #149
+2025/09/17-14:34:39.008 b11 Reusing old log /home/kw92/.config/discord/Local Storage/leveldb/000149.log 
+2025/09/17-14:35:39.744 b12 Level-0 table #153: started
+2025/09/17-14:35:39.748 b12 Level-0 table #153: 43603 bytes OK
+2025/09/17-14:35:39.749 b12 Delete type=0 #149
+2025/09/17-14:35:39.750 b12 Compacting 4@0 + 1@1 files
+2025/09/17-14:35:39.776 b12 Generated table #154@0: 127 keys, 1685779 bytes
+2025/09/17-14:35:39.776 b12 Compacted 4@0 + 1@1 files => 1685779 bytes
+2025/09/17-14:35:39.777 b12 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/09/17-14:35:39.777 b12 Delete type=2 #148
+2025/09/17-14:35:39.777 b12 Delete type=2 #143
+2025/09/17-14:35:39.777 b12 Delete type=2 #150
+2025/09/17-14:35:39.777 b12 Delete type=2 #145
+2025/09/17-14:35:39.777 b12 Delete type=2 #153
+2025/09/17-14:39:04.962 b12 Level-0 table #156: started
+2025/09/17-14:39:04.996 b12 Level-0 table #156: 1619009 bytes OK
+2025/09/17-14:39:04.998 b12 Delete type=0 #152
+2025/09/17-15:07:39.727 b12 Level-0 table #158: started
+2025/09/17-15:07:39.732 b12 Level-0 table #158: 21578 bytes OK
+2025/09/17-15:07:39.733 b12 Delete type=0 #155
+2025/09/17-15:36:39.727 b11 Level-0 table #160: started
+2025/09/17-15:36:39.732 b11 Level-0 table #160: 11960 bytes OK
+2025/09/17-15:36:39.733 b11 Delete type=0 #157
+2025/09/17-15:49:39.726 b12 Level-0 table #162: started
+2025/09/17-15:49:39.731 b12 Level-0 table #162: 14014 bytes OK
+2025/09/17-15:49:39.732 b12 Delete type=0 #159
+2025/09/17-15:49:39.732 b12 Compacting 4@0 + 1@1 files
+2025/09/17-15:49:39.760 b12 Generated table #163@0: 127 keys, 1686357 bytes
+2025/09/17-15:49:39.760 b12 Compacted 4@0 + 1@1 files => 1686357 bytes
+2025/09/17-15:49:39.761 b12 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/09/17-15:49:39.761 b12 Delete type=2 #154
+2025/09/17-15:49:39.761 b12 Delete type=2 #158
+2025/09/17-15:49:39.761 b12 Delete type=2 #160
+2025/09/17-15:49:39.761 b12 Delete type=2 #156
+2025/09/17-15:49:39.761 b12 Delete type=2 #162
+2025/09/17-16:05:39.727 b11 Level-0 table #165: started
+2025/09/17-16:05:39.732 b11 Level-0 table #165: 14505 bytes OK
+2025/09/17-16:05:39.733 b11 Delete type=0 #161
+2025/09/17-16:19:39.726 b12 Level-0 table #167: started
+2025/09/17-16:19:39.731 b12 Level-0 table #167: 15387 bytes OK
+2025/09/17-16:19:39.733 b12 Delete type=0 #164
+2025/09/17-16:34:39.727 b12 Level-0 table #169: started
+2025/09/17-16:34:39.732 b12 Level-0 table #169: 25861 bytes OK
+2025/09/17-16:34:39.733 b12 Delete type=0 #166
+2025/09/17-21:34:24.091 b11 Level-0 table #171: started
+2025/09/17-21:34:24.093 b11 Level-0 table #171: 24442 bytes OK
+2025/09/17-21:34:24.095 b11 Delete type=0 #168
+2025/09/17-21:34:24.095 b11 Compacting 4@0 + 1@1 files
+2025/09/17-21:34:24.153 b11 Generated table #172@0: 127 keys, 1687699 bytes
+2025/09/17-21:34:24.154 b11 Compacted 4@0 + 1@1 files => 1687699 bytes
+2025/09/17-21:34:24.155 b11 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/09/17-21:34:24.155 b11 Delete type=2 #163
+2025/09/17-21:34:24.155 b11 Delete type=2 #165
+2025/09/17-21:34:24.155 b11 Delete type=2 #169
+2025/09/17-21:34:24.155 b11 Delete type=2 #167
+2025/09/17-21:34:24.155 b11 Delete type=2 #171

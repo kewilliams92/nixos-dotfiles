@@ -1,0 +1,46 @@
+12:58:30.558: Platform: Wayland
+12:58:30.558: CPU Name: 11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz
+12:58:30.558: CPU Speed: 1357.535MHz
+12:58:30.559: Physical Cores: 6, Logical Cores: 12
+12:58:30.559: Physical Memory: 23667MB Total, 5308MB Free
+12:58:30.559: Kernel Version: Linux 6.16.1-zen1
+12:58:30.559: Distribution: NixOS "25.11"
+12:58:30.559: Desktop Environment: Hyprland (Hyprland)
+12:58:30.559: Session Type: wayland
+12:58:30.566: Current Date/Time: 2025-09-06, 12:58:30 PM
+12:58:30.566: Browser Hardware Acceleration: true
+12:58:30.566: Qt Version: 6.9.1 (runtime), 6.9.1 (compiled)
+12:58:30.566: Portable mode: false
+12:58:30.616: OBS 31.1.2 (linux)
+12:58:30.616: ---------------------------------
+12:58:30.617: ---------------------------------
+12:58:30.617: audio settings reset:
+12:58:30.617: 	samples per sec: 48000
+12:58:30.617: 	speakers:        2
+12:58:30.617: 	max buffering:   960 milliseconds
+12:58:30.617: 	buffering type:  dynamically increasing
+12:58:30.619: ---------------------------------
+12:58:30.619: Initializing OpenGL...
+12:58:30.619: Using EGL/Wayland
+12:58:30.634: eglGetDisplay failed
+12:58:30.634: device_create (GL) failed
+12:58:30.635: Failed to initialize video.  Your GPU may not be supported, or your graphics drivers may need to be updated.
+12:58:35.268: Freeing OBS context data
+12:58:35.273: == Profiler Results =============================
+12:58:35.273: run_program_init: 4850.86 ms
+12:58:35.273:  ┣OBSApp::AppInit: 19.986 ms
+12:58:35.273:  ┃ ┗OBSApp::InitLocale: 0.828 ms
+12:58:35.273:  ┗OBSApp::OBSInit: 76.497 ms
+12:58:35.273:    ┣obs_startup: 7.902 ms
+12:58:35.273:    ┗OBSBasic::OBSInit: 18.003 ms
+12:58:35.273:      ┣OBSBasic::InitBasicConfig: 0.702 ms
+12:58:35.273:      ┣OBSBasic::ResetAudio: 0.312 ms
+12:58:35.273:      ┗OBSBasic::ResetVideo: 16.939 ms
+12:58:35.273:        ┗obs_init_graphics: 16.931 ms
+12:58:35.273: obs_hotkey_thread(25 ms): min=0 ms, median=0.001 ms, max=0.012 ms, 99th percentile=0.011 ms, 100% below 25 ms
+12:58:35.273: audio_thread(Audio): min=0.004 ms, median=0.011 ms, max=0.042 ms, 99th percentile=0.032 ms
+12:58:35.273: =================================================
+12:58:35.273: == Profiler Time Between Calls ==================
+12:58:35.273: obs_hotkey_thread(25 ms): min=25.022 ms, median=25.081 ms, max=25.177 ms, 100% within ±2% of 25 ms (0% lower, 0% higher)
+12:58:35.273: =================================================
+12:58:35.273: Number of memory leaks: 592

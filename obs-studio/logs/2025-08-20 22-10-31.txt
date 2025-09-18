@@ -1,0 +1,1118 @@
+22:10:31.606: Platform: Wayland
+22:10:31.606: CPU Name: 11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz
+22:10:31.606: CPU Speed: 800.000MHz
+22:10:31.606: Physical Cores: 6, Logical Cores: 12
+22:10:31.606: Physical Memory: 23666MB Total, 7009MB Free
+22:10:31.606: Kernel Version: Linux 6.16.0-zen1
+22:10:31.607: Distribution: NixOS "25.11"
+22:10:31.607: Desktop Environment: Hyprland (Hyprland)
+22:10:31.607: Session Type: wayland
+22:10:31.608: Current Date/Time: 2025-08-20, 10:10:31 PM
+22:10:31.608: Browser Hardware Acceleration: true
+22:10:31.608: Qt Version: 6.9.1 (runtime), 6.9.1 (compiled)
+22:10:31.608: Portable mode: false
+22:10:31.654: OBS 31.1.2 (linux)
+22:10:31.654: ---------------------------------
+22:10:31.654: ---------------------------------
+22:10:31.654: audio settings reset:
+22:10:31.654: 	samples per sec: 48000
+22:10:31.654: 	speakers:        2
+22:10:31.654: 	max buffering:   960 milliseconds
+22:10:31.654: 	buffering type:  dynamically increasing
+22:10:31.655: ---------------------------------
+22:10:31.655: Initializing OpenGL...
+22:10:31.655: Using EGL/Wayland
+22:10:31.719: Initialized EGL 1.5
+22:10:31.735: Loading up OpenGL on adapter Intel Mesa Intel(R) UHD Graphics (TGL GT1)
+22:10:31.735: OpenGL loaded successfully, version 4.6 (Core Profile) Mesa 25.2.0, shading language 4.60
+22:10:31.862: ---------------------------------
+22:10:31.862: video settings reset:
+22:10:31.862: 	base resolution:   1920x1080
+22:10:31.862: 	output resolution: 1280x720
+22:10:31.862: 	downscale filter:  Bicubic
+22:10:31.862: 	fps:               30/1
+22:10:31.862: 	format:            NV12
+22:10:31.862: 	YUV mode:          Rec. 709/Partial
+22:10:31.863: NV12 texture support enabled
+22:10:31.863: P010 texture support not available
+22:10:31.868: Audio monitoring device:
+22:10:31.868: 	name: Default
+22:10:31.868: 	id: default
+22:10:31.869: ---------------------------------
+22:10:31.876: Failed to load 'en-US' text for module: 'decklink-captions.so'
+22:10:31.881: Failed to load 'en-US' text for module: 'decklink-output-ui.so'
+22:10:31.885: A DeckLink iterator could not be created.  The DeckLink drivers may not be installed
+22:10:31.885: Failed to initialize module 'decklink.so'
+22:10:32.076: [pipewire] Available capture sources:
+22:10:32.076: [pipewire]     - Monitor source
+22:10:32.076: [pipewire]     - Window source
+22:10:32.094: v4l2loopback not installed, virtual camera not registered
+22:10:32.102: [obs-browser]: Version 2.25.3
+22:10:32.102: [obs-browser]: CEF Version 138.0.7204.97 (runtime), 138.0.17+gac9b751+chromium-138.0.7204.97 (compiled)
+22:10:32.131: LIBVA_DRIVER_NAME variable is set, this could prevent FFmpeg VAAPI from working correctly
+22:10:33.770: VAAPI: API version 1.22
+22:10:33.819: FFmpeg VAAPI H264 encoding supported
+22:10:34.051: FFmpeg VAAPI AV1 encoding supported
+22:10:34.268: FFmpeg VAAPI HEVC encoding supported
+22:10:34.708: [obs-nvenc] NVENC version: 12.1 (compiled) / 13.0 (driver), CUDA driver version: 13.0, AV1 supported: false
+22:10:35.645: [obs-websocket] [obs_module_load] you can haz websockets (Version: 5.6.2 | RPC Version: 1)
+22:10:35.645: [obs-websocket] [obs_module_load] Qt version (compile-time): 6.9.1 | Qt version (run-time): 6.9.1
+22:10:35.645: [obs-websocket] [obs_module_load] Linked ASIO Version: 102400
+22:10:35.645: DEPRECATION: obs_frontend_get_global_config is deprecated. Read from global or user configuration explicitly instead.
+22:10:35.645: [obs-websocket] [Config::Load] Existing configuration not found, using defaults.
+22:10:35.645: [obs-websocket] [Config::Load] (FirstLoad) Generating new server password.
+22:10:35.649: [obs-websocket] [obs_module_load] Module loaded.
+22:10:35.681: [vlc-video]: VLC 3.0.21 Vetinari found, VLC video source enabled
+22:10:35.705: [linux-vkcapture] plugin loaded successfully (version 1.5.2)
+22:10:35.761: [obs-backgroundremoval] Plugin loaded successfully (version 1.1.13)
+22:10:35.761: [obs-backgroundremoval] Config folder does not exist, creating: /home/kw92/.config/obs-studio/plugin_config/obs-backgroundremoval/
+22:10:35.761: [obs-backgroundremoval] Failed to open config file /home/kw92/.config/obs-studio/plugin_config/obs-backgroundremoval/config.ini
+22:10:35.761: [obs-backgroundremoval] Failed to open config file /home/kw92/.config/obs-studio/plugin_config/obs-backgroundremoval/config.ini
+22:10:35.889: [obs-backgroundremoval] Latest release is 
+22:10:35.920: [obs-gstreamer] build: 0.4.1, gst-runtime: 1.26.0
+22:10:38.753: [obs-vaapi] version: undefined, gst-runtime: 1.26.0
+22:10:38.754: ---------------------------------
+22:10:38.754:   Loaded Modules:
+22:10:38.754:     obs-vaapi.so
+22:10:38.754:     obs-gstreamer.so
+22:10:38.754:     obs-backgroundremoval.so
+22:10:38.754:     linux-vkcapture.so
+22:10:38.754:     linux-pipewire-audio.so
+22:10:38.754:     libwlrobs.so
+22:10:38.754:     vlc-video.so
+22:10:38.754:     text-freetype2.so
+22:10:38.754:     rtmp-services.so
+22:10:38.754:     obs-x264.so
+22:10:38.754:     obs-websocket.so
+22:10:38.754:     obs-webrtc.so
+22:10:38.754:     obs-vst.so
+22:10:38.754:     obs-transitions.so
+22:10:38.754:     obs-qsv11.so
+22:10:38.754:     obs-outputs.so
+22:10:38.754:     obs-nvenc.so
+22:10:38.754:     obs-libfdk.so
+22:10:38.754:     obs-filters.so
+22:10:38.754:     obs-ffmpeg.so
+22:10:38.754:     obs-browser.so
+22:10:38.754:     linux-v4l2.so
+22:10:38.754:     linux-pulseaudio.so
+22:10:38.754:     linux-pipewire.so
+22:10:38.754:     linux-jack.so
+22:10:38.754:     linux-capture.so
+22:10:38.754:     linux-alsa.so
+22:10:38.754:     image-source.so
+22:10:38.754:     frontend-tools.so
+22:10:38.754:     decklink-output-ui.so
+22:10:38.754:     decklink-captions.so
+22:10:38.754: ---------------------------------
+22:10:38.754: ---------------------------------
+22:10:38.754: Available Encoders:
+22:10:38.754:   Video Encoders:
+22:10:38.754: 	- ffmpeg_svt_av1 (SVT-AV1)
+22:10:38.754: 	- ffmpeg_aom_av1 (AOM AV1)
+22:10:38.754: 	- ffmpeg_vaapi_tex (FFmpeg VAAPI H.264)
+22:10:38.754: 	- av1_ffmpeg_vaapi_tex (FFmpeg VAAPI AV1)
+22:10:38.754: 	- hevc_ffmpeg_vaapi_tex (FFmpeg VAAPI HEVC)
+22:10:38.754: 	- obs_nvenc_h264_tex (NVIDIA NVENC H.264)
+22:10:38.754: 	- obs_nvenc_hevc_tex (NVIDIA NVENC HEVC)
+22:10:38.754: 	- obs_x264 (x264)
+22:10:38.754:   Audio Encoders:
+22:10:38.754: 	- ffmpeg_aac (FFmpeg AAC)
+22:10:38.754: 	- ffmpeg_opus (FFmpeg Opus)
+22:10:38.754: 	- ffmpeg_pcm_s16le (FFmpeg PCM (16-bit))
+22:10:38.754: 	- ffmpeg_pcm_s24le (FFmpeg PCM (24-bit))
+22:10:38.754: 	- ffmpeg_pcm_f32le (FFmpeg PCM (32-bit float))
+22:10:38.754: 	- ffmpeg_alac (FFmpeg ALAC (24-bit))
+22:10:38.754: 	- ffmpeg_flac (FFmpeg FLAC (16-bit))
+22:10:38.754: 	- libfdk_aac (libfdk AAC)
+22:10:38.754: ==== Startup complete ===============================================
+22:10:38.757: No scene file found, creating default scene
+22:10:38.781: All scene data cleared
+22:10:38.781: ------------------------------------------------
+22:10:38.794: pulse-input: Server name: 'PulseAudio (on PipeWire 1.4.6) 15.0.0'
+22:10:38.794: pulse-input: Audio format: s32le, 48000 Hz, 2 channels
+22:10:38.794: pulse-input: Started recording from 'alsa_output.pci-0000_00_1f.3-platform-skl_hda_dsp_generic.HiFi__Speaker__sink.monitor' (default)
+22:10:38.794: pulse-input: Server name: 'PulseAudio (on PipeWire 1.4.6) 15.0.0'
+22:10:38.794: pulse-input: Audio format: s32le, 48000 Hz, 2 channels
+22:10:38.794: pulse-input: Started recording from 'alsa_input.pci-0000_00_1f.3-platform-skl_hda_dsp_generic.HiFi__Mic1__source' (default)
+22:10:38.795: Switched to scene 'Scene'
+22:10:38.795: Created scene collection 'Untitled' (clean, Untitled.json)
+22:10:38.795: ------------------------------------------------
+22:10:39.335: adding 21 milliseconds of audio buffering, total audio buffering is now 21 milliseconds (source: Desktop Audio)
+22:10:39.335: 
+22:11:08.011: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Try to disable surface 0x24fe11c0 with focusing surface 0x2419ddb0
+22:11:35.961: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Try to disable surface 0x1f9c3370 with focusing surface 0x23f3b350
+22:11:37.292: v4l2-input: Start capture from 
+22:11:37.292: v4l2-input: Unable to open device
+22:11:37.292: v4l2-input: Initialization failed, errno: No such file or directory
+22:11:37.298: User added source 'Video Capture Device (V4L2)' (v4l2_input) to scene 'Scene'
+22:11:37.310: v4l2-input: /dev/video1 seems to not support video capture
+22:11:37.416: v4l2-input: Found device 'HP Wide Vision HD Camera: HP Wi' at /dev/video0
+22:11:37.420: v4l2-input: Found input 'Camera 1' (Index 0)
+22:11:37.421: v4l2-controls: setting default for Power Line Frequency to 2
+22:11:37.422: v4l2-controls: setting default for Auto Exposure to 3
+22:11:37.424: v4l2-input: Pixelformat: Motion-JPEG (available)
+22:11:37.424: v4l2-input: Pixelformat: YUYV 4:2:2 (available)
+22:11:37.424: v4l2-input: Pixelformat: RGB3 (Emulated) (unavailable)
+22:11:37.424: v4l2-input: Pixelformat: BGR3 (Emulated) (available)
+22:11:37.424: v4l2-input: Pixelformat: YU12 (Emulated) (available)
+22:11:37.424: v4l2-input: Pixelformat: YV12 (Emulated) (available)
+22:11:37.424: v4l2-input: Stepwise and Continuous framesizes are currently hardcoded
+22:11:37.425: v4l2-input: Stepwise and Continuous framerates are currently hardcoded
+22:11:37.426: v4l2-input: Pixelformat: Motion-JPEG (available)
+22:11:37.426: v4l2-input: Pixelformat: YUYV 4:2:2 (available)
+22:11:37.426: v4l2-input: Pixelformat: RGB3 (Emulated) (unavailable)
+22:11:37.426: v4l2-input: Pixelformat: BGR3 (Emulated) (available)
+22:11:37.426: v4l2-input: Pixelformat: YU12 (Emulated) (available)
+22:11:37.426: v4l2-input: Pixelformat: YV12 (Emulated) (available)
+22:11:37.427: v4l2-input: Stepwise and Continuous framesizes are currently hardcoded
+22:11:37.427: v4l2-input: Stepwise and Continuous framerates are currently hardcoded
+22:11:37.429: v4l2-input: Stepwise and Continuous framerates are currently hardcoded
+22:11:37.435: v4l2-input: Start capture from /dev/video0
+22:11:37.435: v4l2-input: Input: 0
+22:11:37.439: v4l2-input: Resolution: 640x360
+22:11:37.439: v4l2-input: Pixelformat: MJPG
+22:11:37.439: v4l2-input: Linesize: 0 Bytes
+22:11:37.439: v4l2-input: Framerate: 30.00 fps
+22:11:37.444: v4l2-input: /dev/video0: select timeout set to 166666 (5x frame periods)
+22:12:00.716: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Try to disable surface 0x20093850 with focusing surface 0x23e77600
+22:12:02.801: PipeWire initialized
+22:12:02.803: User added source 'Screen Capture (PipeWire)' (pipewire-screen-capture-source) to scene 'Scene'
+22:12:02.810: [pipewire] Screencast session created
+22:12:04.651: [pipewire] Asking for monitor and window
+22:12:04.660: [pipewire] source selected, setting up screencast
+22:12:04.665: [pipewire] Server version: 1.4.6
+22:12:04.665: [pipewire] Library version: 1.4.6
+22:12:04.665: [pipewire] Header version: 1.4.6
+22:12:04.665: [pipewire] Created stream 0x24201c70
+22:12:04.665: [pipewire] Stream 0x24201c70 state: "connecting" (error: none)
+22:12:04.666: [pipewire] Playing stream 0x24201c70
+22:12:04.666: [pipewire] Stream 0x24201c70 state: "paused" (error: none)
+22:12:04.677: [pipewire] Negotiated format:
+22:12:04.677: [pipewire]     Format: 8 (Spa:Enum:VideoFormat:BGRx)
+22:12:04.677: [pipewire]     Modifier: 0x0
+22:12:04.677: [pipewire]     Size: 1920x1080
+22:12:04.677: [pipewire]     Framerate: 0/1
+22:12:04.679: [pipewire] Negotiated format:
+22:12:04.679: [pipewire]     Format: 8 (Spa:Enum:VideoFormat:BGRx)
+22:12:04.679: [pipewire]     Modifier: 0x100000000000008
+22:12:04.679: [pipewire]     Size: 1920x1080
+22:12:04.679: [pipewire]     Framerate: 0/1
+22:12:04.686: [pipewire] Stream 0x24201c70 state: "streaming" (error: none)
+22:12:04.714: Cannot create EGLImage: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+22:12:04.714: [pipewire] Renegotiating stream
+22:12:04.714: [pipewire] Stream 0x24201c70 state: "paused" (error: none)
+22:12:04.714: [pipewire] Negotiated format:
+22:12:04.714: [pipewire]     Format: 8 (Spa:Enum:VideoFormat:BGRx)
+22:12:04.714: [pipewire]     Modifier: 0x100000000000008
+22:12:04.714: [pipewire]     Size: 1920x1080
+22:12:04.714: [pipewire]     Framerate: 0/1
+22:12:04.716: [pipewire] Negotiated format:
+22:12:04.716: [pipewire]     Format: 8 (Spa:Enum:VideoFormat:BGRx)
+22:12:04.716: [pipewire]     Modifier: 0x100000000000006
+22:12:04.716: [pipewire]     Size: 1920x1080
+22:12:04.716: [pipewire]     Framerate: 0/1
+22:12:04.722: [pipewire] Stream 0x24201c70 state: "streaming" (error: none)
+22:12:04.748: Cannot create EGLImage: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+22:12:04.748: [pipewire] Renegotiating stream
+22:12:04.748: [pipewire] Stream 0x24201c70 state: "paused" (error: none)
+22:12:04.748: [pipewire] Negotiated format:
+22:12:04.748: [pipewire]     Format: 8 (Spa:Enum:VideoFormat:BGRx)
+22:12:04.748: [pipewire]     Modifier: 0x100000000000006
+22:12:04.748: [pipewire]     Size: 1920x1080
+22:12:04.748: [pipewire]     Framerate: 0/1
+22:12:04.750: [pipewire] Negotiated format:
+22:12:04.750: [pipewire]     Format: 8 (Spa:Enum:VideoFormat:BGRx)
+22:12:04.750: [pipewire]     Modifier: 0x100000000000002
+22:12:04.750: [pipewire]     Size: 1920x1080
+22:12:04.750: [pipewire]     Framerate: 0/1
+22:12:04.756: [pipewire] Stream 0x24201c70 state: "streaming" (error: none)
+22:12:29.231: [obs-nvenc: 'simple_video_stream'] Not running on NVIDIA GPU, falling back to non-texture encoder
+22:12:29.318: [obs-nvenc: 'simple_video_stream'] settings:
+22:12:29.318: 	codec:        H264
+22:12:29.318: 	rate_control: CBR
+22:12:29.318: 	bitrate:      2500
+22:12:29.318: 	keyint:       250
+22:12:29.318: 	preset:       p5
+22:12:29.318: 	tuning:       hq
+22:12:29.318: 	multipass:    qres
+22:12:29.318: 	profile:      high
+22:12:29.318: 	width:        1280
+22:12:29.318: 	height:       720
+22:12:29.318: 	b-frames:     2
+22:12:29.318: 	b-ref-mode:   0
+22:12:29.318: 	lookahead:    true (8 frames)
+22:12:29.318: 	aq:           true
+22:12:29.318: 
+22:12:29.344: libfdk_aac encoder created
+22:12:29.344: libfdk_aac bitrate: 160, channels: 2
+22:12:29.395: ==== Recording Start ===============================================
+22:12:29.395: [ffmpeg muxer: 'simple_file_output'] Writing file '/home/kw92/2025-08-20 22-12-29.mkv'...
+22:12:34.396: [ffmpeg muxer: 'simple_file_output'] Output of file '/home/kw92/2025-08-20 22-12-29.mkv' stopped
+22:12:34.396: Output 'simple_file_output': stopping
+22:12:34.396: Output 'simple_file_output': Total frames output: 136
+22:12:34.396: Output 'simple_file_output': Total drawn frames: 150
+22:12:34.396: ==== Recording Stop ================================================
+22:12:34.477: libfdk_aac encoder destroyed
+22:40:00.171: [obs-nvenc: 'simple_video_stream'] Not running on NVIDIA GPU, falling back to non-texture encoder
+22:40:00.256: [obs-nvenc: 'simple_video_stream'] settings:
+22:40:00.256: 	codec:        H264
+22:40:00.256: 	rate_control: CBR
+22:40:00.256: 	bitrate:      2500
+22:40:00.256: 	keyint:       250
+22:40:00.256: 	preset:       p5
+22:40:00.256: 	tuning:       hq
+22:40:00.256: 	multipass:    qres
+22:40:00.256: 	profile:      high
+22:40:00.256: 	width:        1280
+22:40:00.256: 	height:       720
+22:40:00.256: 	b-frames:     2
+22:40:00.256: 	b-ref-mode:   0
+22:40:00.256: 	lookahead:    true (8 frames)
+22:40:00.256: 	aq:           true
+22:40:00.256: 
+22:40:00.280: libfdk_aac encoder created
+22:40:00.280: libfdk_aac bitrate: 160, channels: 2
+22:40:00.281: ==== Recording Start ===============================================
+22:40:00.281: [ffmpeg muxer: 'simple_file_output'] Writing file '/home/kw92/2025-08-20 22-40-00.mkv'...
+22:40:08.807: [ffmpeg muxer: 'simple_file_output'] Output of file '/home/kw92/2025-08-20 22-40-00.mkv' stopped
+22:40:08.807: Output 'simple_file_output': stopping
+22:40:08.807: Output 'simple_file_output': Total frames output: 240
+22:40:08.807: Output 'simple_file_output': Total drawn frames: 256
+22:40:08.807: ==== Recording Stop ================================================
+22:40:08.891: libfdk_aac encoder destroyed
+22:42:02.036: [obs-nvenc: 'simple_video_stream'] Not running on NVIDIA GPU, falling back to non-texture encoder
+22:42:02.121: [obs-nvenc: 'simple_video_stream'] settings:
+22:42:02.121: 	codec:        H264
+22:42:02.121: 	rate_control: CBR
+22:42:02.121: 	bitrate:      2500
+22:42:02.121: 	keyint:       250
+22:42:02.121: 	preset:       p5
+22:42:02.121: 	tuning:       hq
+22:42:02.121: 	multipass:    qres
+22:42:02.121: 	profile:      high
+22:42:02.121: 	width:        1280
+22:42:02.121: 	height:       720
+22:42:02.121: 	b-frames:     2
+22:42:02.121: 	b-ref-mode:   0
+22:42:02.121: 	lookahead:    true (8 frames)
+22:42:02.121: 	aq:           true
+22:42:02.121: 
+22:42:02.143: libfdk_aac encoder created
+22:42:02.143: libfdk_aac bitrate: 160, channels: 2
+22:42:02.144: ==== Recording Start ===============================================
+22:42:02.144: [ffmpeg muxer: 'simple_file_output'] Writing file '/home/kw92/2025-08-20 22-42-02.mkv'...
+22:42:06.707: [ffmpeg muxer: 'simple_file_output'] Output of file '/home/kw92/2025-08-20 22-42-02.mkv' stopped
+22:42:06.708: Output 'simple_file_output': stopping
+22:42:06.708: Output 'simple_file_output': Total frames output: 121
+22:42:06.708: Output 'simple_file_output': Total drawn frames: 137
+22:42:06.708: ==== Recording Stop ================================================
+22:42:06.793: libfdk_aac encoder destroyed
+22:52:32.668: [obs-nvenc: 'simple_video_stream'] Not running on NVIDIA GPU, falling back to non-texture encoder
+22:52:32.772: [obs-nvenc: 'simple_video_stream'] settings:
+22:52:32.772: 	codec:        H264
+22:52:32.772: 	rate_control: CBR
+22:52:32.772: 	bitrate:      2500
+22:52:32.772: 	keyint:       250
+22:52:32.772: 	preset:       p5
+22:52:32.772: 	tuning:       hq
+22:52:32.772: 	multipass:    qres
+22:52:32.772: 	profile:      high
+22:52:32.772: 	width:        1280
+22:52:32.772: 	height:       720
+22:52:32.772: 	b-frames:     2
+22:52:32.772: 	b-ref-mode:   0
+22:52:32.772: 	lookahead:    true (8 frames)
+22:52:32.772: 	aq:           true
+22:52:32.772: 
+22:52:32.803: libfdk_aac encoder created
+22:52:32.803: libfdk_aac bitrate: 160, channels: 2
+22:52:32.805: ==== Recording Start ===============================================
+22:52:32.805: [ffmpeg muxer: 'simple_file_output'] Writing file '/home/kw92/2025-08-20 22-52-32.mkv'...
+22:52:39.466: [ffmpeg muxer: 'simple_file_output'] Output of file '/home/kw92/2025-08-20 22-52-32.mkv' stopped
+22:52:39.466: Output 'simple_file_output': stopping
+22:52:39.466: Output 'simple_file_output': Total frames output: 184
+22:52:39.466: Output 'simple_file_output': Total drawn frames: 199
+22:52:39.467: ==== Recording Stop ================================================
+22:52:39.560: libfdk_aac encoder destroyed
+22:52:54.729: [obs-nvenc: 'simple_video_stream'] Not running on NVIDIA GPU, falling back to non-texture encoder
+22:52:54.832: [obs-nvenc: 'simple_video_stream'] settings:
+22:52:54.832: 	codec:        H264
+22:52:54.832: 	rate_control: CBR
+22:52:54.832: 	bitrate:      2500
+22:52:54.832: 	keyint:       250
+22:52:54.832: 	preset:       p5
+22:52:54.832: 	tuning:       hq
+22:52:54.832: 	multipass:    qres
+22:52:54.832: 	profile:      high
+22:52:54.832: 	width:        1280
+22:52:54.832: 	height:       720
+22:52:54.832: 	b-frames:     2
+22:52:54.832: 	b-ref-mode:   0
+22:52:54.832: 	lookahead:    true (8 frames)
+22:52:54.832: 	aq:           true
+22:52:54.832: 
+22:52:54.859: libfdk_aac encoder created
+22:52:54.859: libfdk_aac bitrate: 160, channels: 2
+22:52:54.860: ==== Recording Start ===============================================
+22:52:54.860: [ffmpeg muxer: 'simple_file_output'] Writing file '/home/kw92/2025-08-20 22-52-54.mkv'...
+22:53:00.672: [ffmpeg muxer: 'simple_file_output'] Output of file '/home/kw92/2025-08-20 22-52-54.mkv' stopped
+22:53:00.672: Output 'simple_file_output': stopping
+22:53:00.672: Output 'simple_file_output': Total frames output: 159
+22:53:00.672: Output 'simple_file_output': Total drawn frames: 175
+22:53:00.674: ==== Recording Stop ================================================
+22:53:00.768: libfdk_aac encoder destroyed
+22:53:33.419: [obs-nvenc: 'simple_video_stream'] Not running on NVIDIA GPU, falling back to non-texture encoder
+22:53:33.520: [obs-nvenc: 'simple_video_stream'] settings:
+22:53:33.520: 	codec:        H264
+22:53:33.520: 	rate_control: CBR
+22:53:33.520: 	bitrate:      2500
+22:53:33.520: 	keyint:       250
+22:53:33.520: 	preset:       p5
+22:53:33.520: 	tuning:       hq
+22:53:33.520: 	multipass:    qres
+22:53:33.520: 	profile:      high
+22:53:33.520: 	width:        1280
+22:53:33.520: 	height:       720
+22:53:33.520: 	b-frames:     2
+22:53:33.520: 	b-ref-mode:   0
+22:53:33.520: 	lookahead:    true (8 frames)
+22:53:33.520: 	aq:           true
+22:53:33.520: 
+22:53:33.547: libfdk_aac encoder created
+22:53:33.547: libfdk_aac bitrate: 160, channels: 2
+22:53:33.549: ==== Recording Start ===============================================
+22:53:33.549: [ffmpeg muxer: 'simple_file_output'] Writing file '/home/kw92/2025-08-20 22-53-33.mkv'...
+22:54:17.277: [ffmpeg muxer: 'simple_file_output'] Output of file '/home/kw92/2025-08-20 22-53-33.mkv' stopped
+22:54:17.277: Output 'simple_file_output': stopping
+22:54:17.277: Output 'simple_file_output': Total frames output: 1296
+22:54:17.277: Output 'simple_file_output': Total drawn frames: 1312
+22:54:17.278: ==== Recording Stop ================================================
+22:54:17.370: libfdk_aac encoder destroyed
+23:09:02.713: [obs-nvenc: 'simple_video_stream'] Not running on NVIDIA GPU, falling back to non-texture encoder
+23:09:02.801: [obs-nvenc: 'simple_video_stream'] settings:
+23:09:02.801: 	codec:        H264
+23:09:02.801: 	rate_control: CBR
+23:09:02.801: 	bitrate:      2500
+23:09:02.801: 	keyint:       250
+23:09:02.801: 	preset:       p5
+23:09:02.801: 	tuning:       hq
+23:09:02.801: 	multipass:    qres
+23:09:02.801: 	profile:      high
+23:09:02.801: 	width:        1280
+23:09:02.801: 	height:       720
+23:09:02.801: 	b-frames:     2
+23:09:02.801: 	b-ref-mode:   0
+23:09:02.801: 	lookahead:    true (8 frames)
+23:09:02.801: 	aq:           true
+23:09:02.801: 
+23:09:02.824: libfdk_aac encoder created
+23:09:02.824: libfdk_aac bitrate: 160, channels: 2
+23:09:02.825: ==== Recording Start ===============================================
+23:09:02.825: [ffmpeg muxer: 'simple_file_output'] Writing file '/home/kw92/2025-08-20 23-09-02.mkv'...
+23:10:30.870: [ffmpeg muxer: 'simple_file_output'] Output of file '/home/kw92/2025-08-20 23-09-02.mkv' stopped
+23:10:30.870: Output 'simple_file_output': stopping
+23:10:30.870: Output 'simple_file_output': Total frames output: 2626
+23:10:30.870: Output 'simple_file_output': Total drawn frames: 2642
+23:10:30.870: ==== Recording Stop ================================================
+23:10:30.953: libfdk_aac encoder destroyed
+23:12:37.206: [obs-nvenc: 'simple_video_stream'] Not running on NVIDIA GPU, falling back to non-texture encoder
+23:12:37.290: [obs-nvenc: 'simple_video_stream'] settings:
+23:12:37.290: 	codec:        H264
+23:12:37.290: 	rate_control: CBR
+23:12:37.290: 	bitrate:      2500
+23:12:37.290: 	keyint:       250
+23:12:37.290: 	preset:       p5
+23:12:37.290: 	tuning:       hq
+23:12:37.290: 	multipass:    qres
+23:12:37.290: 	profile:      high
+23:12:37.290: 	width:        1280
+23:12:37.290: 	height:       720
+23:12:37.290: 	b-frames:     2
+23:12:37.290: 	b-ref-mode:   0
+23:12:37.290: 	lookahead:    true (8 frames)
+23:12:37.290: 	aq:           true
+23:12:37.290: 
+23:12:37.313: libfdk_aac encoder created
+23:12:37.313: libfdk_aac bitrate: 160, channels: 2
+23:12:37.314: ==== Recording Start ===============================================
+23:12:37.314: [ffmpeg muxer: 'simple_file_output'] Writing file '/home/kw92/2025-08-20 23-12-37.mkv'...
+23:13:04.873: [ffmpeg muxer: 'simple_file_output'] Output of file '/home/kw92/2025-08-20 23-12-37.mkv' stopped
+23:13:04.873: Output 'simple_file_output': stopping
+23:13:04.873: Output 'simple_file_output': Total frames output: 811
+23:13:04.873: Output 'simple_file_output': Total drawn frames: 827
+23:13:04.873: ==== Recording Stop ================================================
+23:13:04.955: libfdk_aac encoder destroyed
+23:13:35.433: [obs-nvenc: 'simple_video_stream'] Not running on NVIDIA GPU, falling back to non-texture encoder
+23:13:35.516: [obs-nvenc: 'simple_video_stream'] settings:
+23:13:35.516: 	codec:        H264
+23:13:35.516: 	rate_control: CBR
+23:13:35.516: 	bitrate:      2500
+23:13:35.516: 	keyint:       250
+23:13:35.516: 	preset:       p5
+23:13:35.516: 	tuning:       hq
+23:13:35.516: 	multipass:    qres
+23:13:35.516: 	profile:      high
+23:13:35.516: 	width:        1280
+23:13:35.516: 	height:       720
+23:13:35.516: 	b-frames:     2
+23:13:35.516: 	b-ref-mode:   0
+23:13:35.516: 	lookahead:    true (8 frames)
+23:13:35.516: 	aq:           true
+23:13:35.516: 
+23:13:35.537: libfdk_aac encoder created
+23:13:35.537: libfdk_aac bitrate: 160, channels: 2
+23:13:35.538: ==== Recording Start ===============================================
+23:13:35.538: [ffmpeg muxer: 'simple_file_output'] Writing file '/home/kw92/2025-08-20 23-13-35.mkv'...
+23:13:48.140: [ffmpeg muxer: 'simple_file_output'] Output of file '/home/kw92/2025-08-20 23-13-35.mkv' stopped
+23:13:48.140: Output 'simple_file_output': stopping
+23:13:48.140: Output 'simple_file_output': Total frames output: 362
+23:13:48.140: Output 'simple_file_output': Total drawn frames: 378
+23:13:48.140: ==== Recording Stop ================================================
+23:13:48.224: libfdk_aac encoder destroyed
+23:16:34.668: [obs-nvenc: 'simple_video_stream'] Not running on NVIDIA GPU, falling back to non-texture encoder
+23:16:34.752: [obs-nvenc: 'simple_video_stream'] settings:
+23:16:34.752: 	codec:        H264
+23:16:34.752: 	rate_control: CBR
+23:16:34.752: 	bitrate:      2500
+23:16:34.752: 	keyint:       250
+23:16:34.752: 	preset:       p5
+23:16:34.752: 	tuning:       hq
+23:16:34.752: 	multipass:    qres
+23:16:34.752: 	profile:      high
+23:16:34.752: 	width:        1280
+23:16:34.752: 	height:       720
+23:16:34.752: 	b-frames:     2
+23:16:34.752: 	b-ref-mode:   0
+23:16:34.752: 	lookahead:    true (8 frames)
+23:16:34.752: 	aq:           true
+23:16:34.752: 
+23:16:34.774: libfdk_aac encoder created
+23:16:34.774: libfdk_aac bitrate: 160, channels: 2
+23:16:34.775: ==== Recording Start ===============================================
+23:16:34.775: [ffmpeg muxer: 'simple_file_output'] Writing file '/home/kw92/2025-08-20 23-16-34.mkv'...
+23:17:23.435: [ffmpeg muxer: 'simple_file_output'] Output of file '/home/kw92/2025-08-20 23-16-34.mkv' stopped
+23:17:23.435: Output 'simple_file_output': stopping
+23:17:23.435: Output 'simple_file_output': Total frames output: 1444
+23:17:23.435: Output 'simple_file_output': Total drawn frames: 1460
+23:17:23.436: ==== Recording Stop ================================================
+23:17:23.522: libfdk_aac encoder destroyed
+23:18:08.635: ---------------------------------
+23:18:08.635: video settings reset:
+23:18:08.635: 	base resolution:   1920x1080
+23:18:08.635: 	output resolution: 1280x720
+23:18:08.635: 	downscale filter:  Bicubic
+23:18:08.635: 	fps:               60/1
+23:18:08.635: 	format:            NV12
+23:18:08.635: 	YUV mode:          Rec. 709/Partial
+23:18:08.635: NV12 texture support enabled
+23:18:08.635: P010 texture support not available
+23:18:08.638: Settings changed (video)
+23:18:08.638: ------------------------------------------------
+23:18:12.189: [obs-nvenc: 'simple_video_stream'] Not running on NVIDIA GPU, falling back to non-texture encoder
+23:18:12.275: [obs-nvenc: 'simple_video_stream'] settings:
+23:18:12.275: 	codec:        H264
+23:18:12.275: 	rate_control: CBR
+23:18:12.275: 	bitrate:      2500
+23:18:12.275: 	keyint:       250
+23:18:12.275: 	preset:       p5
+23:18:12.275: 	tuning:       hq
+23:18:12.275: 	multipass:    qres
+23:18:12.275: 	profile:      high
+23:18:12.275: 	width:        1280
+23:18:12.275: 	height:       720
+23:18:12.275: 	b-frames:     2
+23:18:12.275: 	b-ref-mode:   0
+23:18:12.275: 	lookahead:    true (8 frames)
+23:18:12.275: 	aq:           true
+23:18:12.275: 
+23:18:12.297: libfdk_aac encoder created
+23:18:12.297: libfdk_aac bitrate: 160, channels: 2
+23:18:12.298: ==== Recording Start ===============================================
+23:18:12.298: [ffmpeg muxer: 'simple_file_output'] Writing file '/home/kw92/2025-08-20 23-18-12.mkv'...
+23:18:18.259: [ffmpeg muxer: 'simple_file_output'] Output of file '/home/kw92/2025-08-20 23-18-12.mkv' stopped
+23:18:18.259: Output 'simple_file_output': stopping
+23:18:18.259: Output 'simple_file_output': Total frames output: 341
+23:18:18.259: Output 'simple_file_output': Total drawn frames: 357 (358 attempted)
+23:18:18.259: Output 'simple_file_output': Number of lagged frames due to rendering lag/stalls: 1 (0.3%)
+23:18:18.259: ==== Recording Stop ================================================
+23:18:18.342: libfdk_aac encoder destroyed
+23:18:48.232: [obs-nvenc: 'simple_video_stream'] Not running on NVIDIA GPU, falling back to non-texture encoder
+23:18:48.317: [obs-nvenc: 'simple_video_stream'] settings:
+23:18:48.317: 	codec:        H264
+23:18:48.317: 	rate_control: CBR
+23:18:48.317: 	bitrate:      2500
+23:18:48.317: 	keyint:       250
+23:18:48.317: 	preset:       p5
+23:18:48.317: 	tuning:       hq
+23:18:48.317: 	multipass:    qres
+23:18:48.317: 	profile:      high
+23:18:48.317: 	width:        1280
+23:18:48.317: 	height:       720
+23:18:48.317: 	b-frames:     2
+23:18:48.317: 	b-ref-mode:   0
+23:18:48.317: 	lookahead:    true (8 frames)
+23:18:48.317: 	aq:           true
+23:18:48.317: 
+23:18:48.339: libfdk_aac encoder created
+23:18:48.339: libfdk_aac bitrate: 160, channels: 2
+23:18:48.340: ==== Recording Start ===============================================
+23:18:48.340: [ffmpeg muxer: 'simple_file_output'] Writing file '/home/kw92/2025-08-20 23-18-48.mkv'...
+23:19:29.043: [ffmpeg muxer: 'simple_file_output'] Output of file '/home/kw92/2025-08-20 23-18-48.mkv' stopped
+23:19:29.043: Output 'simple_file_output': stopping
+23:19:29.043: Output 'simple_file_output': Total frames output: 2426
+23:19:29.043: Output 'simple_file_output': Total drawn frames: 2442
+23:19:29.044: ==== Recording Stop ================================================
+23:19:29.127: libfdk_aac encoder destroyed
+23:19:47.042: [obs-nvenc: 'simple_video_stream'] Not running on NVIDIA GPU, falling back to non-texture encoder
+23:19:47.129: [obs-nvenc: 'simple_video_stream'] settings:
+23:19:47.129: 	codec:        H264
+23:19:47.129: 	rate_control: CBR
+23:19:47.129: 	bitrate:      2500
+23:19:47.129: 	keyint:       250
+23:19:47.129: 	preset:       p5
+23:19:47.129: 	tuning:       hq
+23:19:47.129: 	multipass:    qres
+23:19:47.129: 	profile:      high
+23:19:47.129: 	width:        1280
+23:19:47.129: 	height:       720
+23:19:47.129: 	b-frames:     2
+23:19:47.129: 	b-ref-mode:   0
+23:19:47.129: 	lookahead:    true (8 frames)
+23:19:47.129: 	aq:           true
+23:19:47.129: 
+23:19:47.150: libfdk_aac encoder created
+23:19:47.150: libfdk_aac bitrate: 160, channels: 2
+23:19:47.152: ==== Recording Start ===============================================
+23:19:47.152: [ffmpeg muxer: 'simple_file_output'] Writing file '/home/kw92/2025-08-20 23-19-47.mkv'...
+23:21:21.077: [ffmpeg muxer: 'simple_file_output'] Output of file '/home/kw92/2025-08-20 23-19-47.mkv' stopped
+23:21:21.077: Output 'simple_file_output': stopping
+23:21:21.077: Output 'simple_file_output': Total frames output: 5620
+23:21:21.077: Output 'simple_file_output': Total drawn frames: 5636
+23:21:21.077: ==== Recording Stop ================================================
+23:21:21.161: libfdk_aac encoder destroyed
+23:21:53.499: [obs-nvenc: 'simple_video_stream'] Not running on NVIDIA GPU, falling back to non-texture encoder
+23:21:53.585: [obs-nvenc: 'simple_video_stream'] settings:
+23:21:53.585: 	codec:        H264
+23:21:53.585: 	rate_control: CBR
+23:21:53.585: 	bitrate:      2500
+23:21:53.585: 	keyint:       250
+23:21:53.585: 	preset:       p5
+23:21:53.585: 	tuning:       hq
+23:21:53.585: 	multipass:    qres
+23:21:53.585: 	profile:      high
+23:21:53.585: 	width:        1280
+23:21:53.585: 	height:       720
+23:21:53.585: 	b-frames:     2
+23:21:53.585: 	b-ref-mode:   0
+23:21:53.585: 	lookahead:    true (8 frames)
+23:21:53.585: 	aq:           true
+23:21:53.585: 
+23:21:53.607: libfdk_aac encoder created
+23:21:53.607: libfdk_aac bitrate: 160, channels: 2
+23:21:53.608: ==== Recording Start ===============================================
+23:21:53.608: [ffmpeg muxer: 'simple_file_output'] Writing file '/home/kw92/2025-08-20 23-21-53.mkv'...
+23:21:59.487: [ffmpeg muxer: 'simple_file_output'] Output of file '/home/kw92/2025-08-20 23-21-53.mkv' stopped
+23:21:59.487: Output 'simple_file_output': stopping
+23:21:59.487: Output 'simple_file_output': Total frames output: 337
+23:21:59.487: Output 'simple_file_output': Total drawn frames: 352
+23:21:59.487: ==== Recording Stop ================================================
+23:21:59.575: libfdk_aac encoder destroyed
+23:22:26.172: [obs-nvenc: 'simple_video_stream'] Not running on NVIDIA GPU, falling back to non-texture encoder
+23:22:26.257: [obs-nvenc: 'simple_video_stream'] settings:
+23:22:26.257: 	codec:        H264
+23:22:26.257: 	rate_control: CBR
+23:22:26.257: 	bitrate:      2500
+23:22:26.257: 	keyint:       250
+23:22:26.257: 	preset:       p5
+23:22:26.257: 	tuning:       hq
+23:22:26.257: 	multipass:    qres
+23:22:26.257: 	profile:      high
+23:22:26.257: 	width:        1280
+23:22:26.257: 	height:       720
+23:22:26.257: 	b-frames:     2
+23:22:26.257: 	b-ref-mode:   0
+23:22:26.257: 	lookahead:    true (8 frames)
+23:22:26.257: 	aq:           true
+23:22:26.257: 
+23:22:26.279: libfdk_aac encoder created
+23:22:26.279: libfdk_aac bitrate: 160, channels: 2
+23:22:26.280: ==== Recording Start ===============================================
+23:22:26.280: [ffmpeg muxer: 'simple_file_output'] Writing file '/home/kw92/2025-08-20 23-22-26.mkv'...
+23:24:17.940: [ffmpeg muxer: 'simple_file_output'] Output of file '/home/kw92/2025-08-20 23-22-26.mkv' stopped
+23:24:17.940: Output 'simple_file_output': stopping
+23:24:17.940: Output 'simple_file_output': Total frames output: 6684
+23:24:17.940: Output 'simple_file_output': Total drawn frames: 6700
+23:24:17.941: ==== Recording Stop ================================================
+23:24:18.026: libfdk_aac encoder destroyed
+23:26:48.657: [obs-nvenc: 'simple_video_stream'] Not running on NVIDIA GPU, falling back to non-texture encoder
+23:26:48.744: [obs-nvenc: 'simple_video_stream'] settings:
+23:26:48.744: 	codec:        H264
+23:26:48.744: 	rate_control: CBR
+23:26:48.744: 	bitrate:      2500
+23:26:48.744: 	keyint:       250
+23:26:48.744: 	preset:       p5
+23:26:48.744: 	tuning:       hq
+23:26:48.744: 	multipass:    qres
+23:26:48.744: 	profile:      high
+23:26:48.744: 	width:        1280
+23:26:48.744: 	height:       720
+23:26:48.744: 	b-frames:     2
+23:26:48.744: 	b-ref-mode:   0
+23:26:48.744: 	lookahead:    true (8 frames)
+23:26:48.744: 	aq:           true
+23:26:48.744: 
+23:26:48.766: libfdk_aac encoder created
+23:26:48.767: libfdk_aac bitrate: 160, channels: 2
+23:26:48.768: ==== Recording Start ===============================================
+23:26:48.768: [ffmpeg muxer: 'simple_file_output'] Writing file '/home/kw92/2025-08-20 23-26-48.mkv'...
+23:32:43.009: [ffmpeg muxer: 'simple_file_output'] Output of file '/home/kw92/2025-08-20 23-26-48.mkv' stopped
+23:32:43.009: Output 'simple_file_output': stopping
+23:32:43.009: Output 'simple_file_output': Total frames output: 21239
+23:32:43.009: Output 'simple_file_output': Total drawn frames: 21255
+23:32:43.009: ==== Recording Stop ================================================
+23:32:43.095: libfdk_aac encoder destroyed
+23:39:10.316: [obs-nvenc: 'simple_video_stream'] Not running on NVIDIA GPU, falling back to non-texture encoder
+23:39:10.401: [obs-nvenc: 'simple_video_stream'] settings:
+23:39:10.401: 	codec:        H264
+23:39:10.401: 	rate_control: CBR
+23:39:10.401: 	bitrate:      2500
+23:39:10.401: 	keyint:       250
+23:39:10.401: 	preset:       p5
+23:39:10.401: 	tuning:       hq
+23:39:10.401: 	multipass:    qres
+23:39:10.401: 	profile:      high
+23:39:10.401: 	width:        1280
+23:39:10.401: 	height:       720
+23:39:10.401: 	b-frames:     2
+23:39:10.401: 	b-ref-mode:   0
+23:39:10.401: 	lookahead:    true (8 frames)
+23:39:10.401: 	aq:           true
+23:39:10.401: 
+23:39:10.424: libfdk_aac encoder created
+23:39:10.424: libfdk_aac bitrate: 160, channels: 2
+23:39:10.425: ==== Recording Start ===============================================
+23:39:10.425: [ffmpeg muxer: 'simple_file_output'] Writing file '/home/kw92/2025-08-20 23-39-10.mkv'...
+23:39:34.843: [ffmpeg muxer: 'simple_file_output'] Output of file '/home/kw92/2025-08-20 23-39-10.mkv' stopped
+23:39:34.843: Output 'simple_file_output': stopping
+23:39:34.843: Output 'simple_file_output': Total frames output: 1449
+23:39:34.843: Output 'simple_file_output': Total drawn frames: 1465
+23:39:34.844: ==== Recording Stop ================================================
+23:39:34.926: libfdk_aac encoder destroyed
+01:06:13.417: [obs-nvenc: 'simple_video_stream'] Not running on NVIDIA GPU, falling back to non-texture encoder
+01:06:13.504: [obs-nvenc: 'simple_video_stream'] settings:
+01:06:13.504: 	codec:        H264
+01:06:13.504: 	rate_control: CBR
+01:06:13.504: 	bitrate:      2500
+01:06:13.504: 	keyint:       250
+01:06:13.504: 	preset:       p5
+01:06:13.504: 	tuning:       hq
+01:06:13.504: 	multipass:    qres
+01:06:13.504: 	profile:      high
+01:06:13.504: 	width:        1280
+01:06:13.504: 	height:       720
+01:06:13.504: 	b-frames:     2
+01:06:13.504: 	b-ref-mode:   0
+01:06:13.504: 	lookahead:    true (8 frames)
+01:06:13.504: 	aq:           true
+01:06:13.504: 
+01:06:13.527: libfdk_aac encoder created
+01:06:13.527: libfdk_aac bitrate: 160, channels: 2
+01:06:13.528: ==== Recording Start ===============================================
+01:06:13.528: [ffmpeg muxer: 'simple_file_output'] Writing file '/home/kw92/2025-08-21 01-06-13.mkv'...
+01:08:01.096: [ffmpeg muxer: 'simple_file_output'] Output of file '/home/kw92/2025-08-21 01-06-13.mkv' stopped
+01:08:01.096: Output 'simple_file_output': stopping
+01:08:01.096: Output 'simple_file_output': Total frames output: 6418
+01:08:01.096: Output 'simple_file_output': Total drawn frames: 6096 (6454 attempted)
+01:08:01.096: Output 'simple_file_output': Number of lagged frames due to rendering lag/stalls: 358 (5.5%)
+01:08:01.096: Video stopped, number of skipped frames due to encoding lag: 1/6453 (0.0%)
+01:08:01.096: ==== Recording Stop ================================================
+01:08:01.197: libfdk_aac encoder destroyed
+01:09:13.175: [obs-nvenc: 'simple_video_stream'] Not running on NVIDIA GPU, falling back to non-texture encoder
+01:09:13.278: [obs-nvenc: 'simple_video_stream'] settings:
+01:09:13.278: 	codec:        H264
+01:09:13.278: 	rate_control: CBR
+01:09:13.278: 	bitrate:      2500
+01:09:13.278: 	keyint:       250
+01:09:13.278: 	preset:       p5
+01:09:13.278: 	tuning:       hq
+01:09:13.278: 	multipass:    qres
+01:09:13.278: 	profile:      high
+01:09:13.278: 	width:        1280
+01:09:13.278: 	height:       720
+01:09:13.278: 	b-frames:     2
+01:09:13.278: 	b-ref-mode:   0
+01:09:13.278: 	lookahead:    true (8 frames)
+01:09:13.278: 	aq:           true
+01:09:13.278: 
+01:09:13.308: libfdk_aac encoder created
+01:09:13.308: libfdk_aac bitrate: 160, channels: 2
+01:09:13.309: ==== Recording Start ===============================================
+01:09:13.309: [ffmpeg muxer: 'simple_file_output'] Writing file '/home/kw92/2025-08-21 01-09-13.mkv'...
+01:09:18.371: [ffmpeg muxer: 'simple_file_output'] Output of file '/home/kw92/2025-08-21 01-09-13.mkv' stopped
+01:09:18.371: Output 'simple_file_output': stopping
+01:09:18.371: Output 'simple_file_output': Total frames output: 287
+01:09:18.371: Output 'simple_file_output': Total drawn frames: 297 (304 attempted)
+01:09:18.371: Output 'simple_file_output': Number of lagged frames due to rendering lag/stalls: 7 (2.3%)
+01:09:18.372: ==== Recording Stop ================================================
+01:09:18.496: libfdk_aac encoder destroyed
+01:09:28.323: [obs-nvenc: 'simple_video_stream'] Not running on NVIDIA GPU, falling back to non-texture encoder
+01:09:28.423: [obs-nvenc: 'simple_video_stream'] settings:
+01:09:28.423: 	codec:        H264
+01:09:28.423: 	rate_control: CBR
+01:09:28.423: 	bitrate:      2500
+01:09:28.423: 	keyint:       250
+01:09:28.423: 	preset:       p5
+01:09:28.423: 	tuning:       hq
+01:09:28.423: 	multipass:    qres
+01:09:28.423: 	profile:      high
+01:09:28.423: 	width:        1280
+01:09:28.423: 	height:       720
+01:09:28.423: 	b-frames:     2
+01:09:28.423: 	b-ref-mode:   0
+01:09:28.423: 	lookahead:    true (8 frames)
+01:09:28.423: 	aq:           true
+01:09:28.423: 
+01:09:28.454: libfdk_aac encoder created
+01:09:28.454: libfdk_aac bitrate: 160, channels: 2
+01:09:28.456: ==== Recording Start ===============================================
+01:09:28.456: [ffmpeg muxer: 'simple_file_output'] Writing file '/home/kw92/2025-08-21 01-09-28.mkv'...
+01:09:37.861: [ffmpeg muxer: 'simple_file_output'] Output of file '/home/kw92/2025-08-21 01-09-28.mkv' stopped
+01:09:37.861: Output 'simple_file_output': stopping
+01:09:37.861: Output 'simple_file_output': Total frames output: 548
+01:09:37.861: Output 'simple_file_output': Total drawn frames: 560 (564 attempted)
+01:09:37.861: Output 'simple_file_output': Number of lagged frames due to rendering lag/stalls: 4 (0.7%)
+01:09:37.862: ==== Recording Stop ================================================
+01:09:37.959: libfdk_aac encoder destroyed
+01:09:56.126: [obs-nvenc: 'simple_video_stream'] Not running on NVIDIA GPU, falling back to non-texture encoder
+01:09:56.229: [obs-nvenc: 'simple_video_stream'] settings:
+01:09:56.229: 	codec:        H264
+01:09:56.229: 	rate_control: CBR
+01:09:56.229: 	bitrate:      2500
+01:09:56.229: 	keyint:       250
+01:09:56.229: 	preset:       p5
+01:09:56.229: 	tuning:       hq
+01:09:56.229: 	multipass:    qres
+01:09:56.229: 	profile:      high
+01:09:56.229: 	width:        1280
+01:09:56.229: 	height:       720
+01:09:56.229: 	b-frames:     2
+01:09:56.229: 	b-ref-mode:   0
+01:09:56.229: 	lookahead:    true (8 frames)
+01:09:56.229: 	aq:           true
+01:09:56.229: 
+01:09:56.259: libfdk_aac encoder created
+01:09:56.259: libfdk_aac bitrate: 160, channels: 2
+01:09:56.260: ==== Recording Start ===============================================
+01:09:56.260: [ffmpeg muxer: 'simple_file_output'] Writing file '/home/kw92/2025-08-21 01-09-56.mkv'...
+01:10:28.445: [ffmpeg muxer: 'simple_file_output'] Output of file '/home/kw92/2025-08-21 01-09-56.mkv' stopped
+01:10:28.445: Output 'simple_file_output': stopping
+01:10:28.445: Output 'simple_file_output': Total frames output: 1915
+01:10:28.445: Output 'simple_file_output': Total drawn frames: 1927 (1931 attempted)
+01:10:28.445: Output 'simple_file_output': Number of lagged frames due to rendering lag/stalls: 4 (0.2%)
+01:10:28.446: ==== Recording Stop ================================================
+01:10:28.547: libfdk_aac encoder destroyed
+01:10:40.396: [obs-nvenc: 'simple_video_stream'] Not running on NVIDIA GPU, falling back to non-texture encoder
+01:10:40.498: [obs-nvenc: 'simple_video_stream'] settings:
+01:10:40.498: 	codec:        H264
+01:10:40.498: 	rate_control: CBR
+01:10:40.498: 	bitrate:      2500
+01:10:40.498: 	keyint:       250
+01:10:40.498: 	preset:       p5
+01:10:40.498: 	tuning:       hq
+01:10:40.498: 	multipass:    qres
+01:10:40.498: 	profile:      high
+01:10:40.498: 	width:        1280
+01:10:40.498: 	height:       720
+01:10:40.498: 	b-frames:     2
+01:10:40.498: 	b-ref-mode:   0
+01:10:40.498: 	lookahead:    true (8 frames)
+01:10:40.498: 	aq:           true
+01:10:40.498: 
+01:10:40.526: libfdk_aac encoder created
+01:10:40.526: libfdk_aac bitrate: 160, channels: 2
+01:10:40.527: ==== Recording Start ===============================================
+01:10:40.527: [ffmpeg muxer: 'simple_file_output'] Writing file '/home/kw92/2025-08-21 01-10-40.mkv'...
+01:10:49.609: [ffmpeg muxer: 'simple_file_output'] Output of file '/home/kw92/2025-08-21 01-10-40.mkv' stopped
+01:10:49.609: Output 'simple_file_output': stopping
+01:10:49.609: Output 'simple_file_output': Total frames output: 528
+01:10:49.609: Output 'simple_file_output': Total drawn frames: 537 (545 attempted)
+01:10:49.609: Output 'simple_file_output': Number of lagged frames due to rendering lag/stalls: 8 (1.5%)
+01:10:49.610: ==== Recording Stop ================================================
+01:10:49.711: libfdk_aac encoder destroyed
+01:11:16.954: [obs-nvenc: 'simple_video_stream'] Not running on NVIDIA GPU, falling back to non-texture encoder
+01:11:17.055: [obs-nvenc: 'simple_video_stream'] settings:
+01:11:17.055: 	codec:        H264
+01:11:17.055: 	rate_control: CBR
+01:11:17.055: 	bitrate:      2500
+01:11:17.055: 	keyint:       250
+01:11:17.055: 	preset:       p5
+01:11:17.055: 	tuning:       hq
+01:11:17.055: 	multipass:    qres
+01:11:17.055: 	profile:      high
+01:11:17.055: 	width:        1280
+01:11:17.055: 	height:       720
+01:11:17.055: 	b-frames:     2
+01:11:17.055: 	b-ref-mode:   0
+01:11:17.055: 	lookahead:    true (8 frames)
+01:11:17.055: 	aq:           true
+01:11:17.055: 
+01:11:17.084: libfdk_aac encoder created
+01:11:17.084: libfdk_aac bitrate: 160, channels: 2
+01:11:17.086: ==== Recording Start ===============================================
+01:11:17.086: [ffmpeg muxer: 'simple_file_output'] Writing file '/home/kw92/2025-08-21 01-11-16.mkv'...
+01:11:27.235: [ffmpeg muxer: 'simple_file_output'] Output of file '/home/kw92/2025-08-21 01-11-16.mkv' stopped
+01:11:27.235: Output 'simple_file_output': stopping
+01:11:27.235: Output 'simple_file_output': Total frames output: 593
+01:11:27.235: Output 'simple_file_output': Total drawn frames: 599 (609 attempted)
+01:11:27.235: Output 'simple_file_output': Number of lagged frames due to rendering lag/stalls: 10 (1.6%)
+01:11:27.235: ==== Recording Stop ================================================
+01:11:27.333: libfdk_aac encoder destroyed
+01:11:41.307: [obs-nvenc: 'simple_video_stream'] Not running on NVIDIA GPU, falling back to non-texture encoder
+01:11:41.409: [obs-nvenc: 'simple_video_stream'] settings:
+01:11:41.409: 	codec:        H264
+01:11:41.409: 	rate_control: CBR
+01:11:41.409: 	bitrate:      2500
+01:11:41.409: 	keyint:       250
+01:11:41.409: 	preset:       p5
+01:11:41.409: 	tuning:       hq
+01:11:41.409: 	multipass:    qres
+01:11:41.409: 	profile:      high
+01:11:41.409: 	width:        1280
+01:11:41.409: 	height:       720
+01:11:41.409: 	b-frames:     2
+01:11:41.409: 	b-ref-mode:   0
+01:11:41.409: 	lookahead:    true (8 frames)
+01:11:41.409: 	aq:           true
+01:11:41.409: 
+01:11:41.438: libfdk_aac encoder created
+01:11:41.438: libfdk_aac bitrate: 160, channels: 2
+01:11:41.440: ==== Recording Start ===============================================
+01:11:41.440: [ffmpeg muxer: 'simple_file_output'] Writing file '/home/kw92/2025-08-21 01-11-41.mkv'...
+01:13:05.170: [ffmpeg muxer: 'simple_file_output'] Output of file '/home/kw92/2025-08-21 01-11-41.mkv' stopped
+01:13:05.170: Output 'simple_file_output': stopping
+01:13:05.170: Output 'simple_file_output': Total frames output: 5006
+01:13:05.170: Output 'simple_file_output': Total drawn frames: 4784 (5023 attempted)
+01:13:05.170: Output 'simple_file_output': Number of lagged frames due to rendering lag/stalls: 239 (4.8%)
+01:13:05.171: ==== Recording Stop ================================================
+01:13:05.271: libfdk_aac encoder destroyed
+01:14:31.739: [obs-nvenc: 'simple_video_stream'] Not running on NVIDIA GPU, falling back to non-texture encoder
+01:14:31.843: [obs-nvenc: 'simple_video_stream'] settings:
+01:14:31.843: 	codec:        H264
+01:14:31.843: 	rate_control: CBR
+01:14:31.843: 	bitrate:      2500
+01:14:31.843: 	keyint:       250
+01:14:31.843: 	preset:       p5
+01:14:31.843: 	tuning:       hq
+01:14:31.843: 	multipass:    qres
+01:14:31.843: 	profile:      high
+01:14:31.843: 	width:        1280
+01:14:31.843: 	height:       720
+01:14:31.843: 	b-frames:     2
+01:14:31.843: 	b-ref-mode:   0
+01:14:31.843: 	lookahead:    true (8 frames)
+01:14:31.843: 	aq:           true
+01:14:31.843: 
+01:14:31.873: libfdk_aac encoder created
+01:14:31.873: libfdk_aac bitrate: 160, channels: 2
+01:14:31.874: ==== Recording Start ===============================================
+01:14:31.874: [ffmpeg muxer: 'simple_file_output'] Writing file '/home/kw92/2025-08-21 01-14-31.mkv'...
+01:15:49.264: [ffmpeg muxer: 'simple_file_output'] Output of file '/home/kw92/2025-08-21 01-14-31.mkv' stopped
+01:15:49.264: Output 'simple_file_output': stopping
+01:15:49.264: Output 'simple_file_output': Total frames output: 4626
+01:15:49.264: Output 'simple_file_output': Total drawn frames: 4336 (4643 attempted)
+01:15:49.264: Output 'simple_file_output': Number of lagged frames due to rendering lag/stalls: 307 (6.6%)
+01:15:49.265: ==== Recording Stop ================================================
+01:15:49.364: libfdk_aac encoder destroyed
+01:17:12.717: [obs-nvenc: 'simple_video_stream'] Not running on NVIDIA GPU, falling back to non-texture encoder
+01:17:12.819: [obs-nvenc: 'simple_video_stream'] settings:
+01:17:12.819: 	codec:        H264
+01:17:12.819: 	rate_control: CBR
+01:17:12.819: 	bitrate:      2500
+01:17:12.819: 	keyint:       250
+01:17:12.819: 	preset:       p5
+01:17:12.819: 	tuning:       hq
+01:17:12.819: 	multipass:    qres
+01:17:12.819: 	profile:      high
+01:17:12.819: 	width:        1280
+01:17:12.819: 	height:       720
+01:17:12.819: 	b-frames:     2
+01:17:12.819: 	b-ref-mode:   0
+01:17:12.819: 	lookahead:    true (8 frames)
+01:17:12.819: 	aq:           true
+01:17:12.819: 
+01:17:12.847: libfdk_aac encoder created
+01:17:12.847: libfdk_aac bitrate: 160, channels: 2
+01:17:12.849: ==== Recording Start ===============================================
+01:17:12.849: [ffmpeg muxer: 'simple_file_output'] Writing file '/home/kw92/2025-08-21 01-17-12.mkv'...
+01:24:15.332: [ffmpeg muxer: 'simple_file_output'] Output of file '/home/kw92/2025-08-21 01-17-12.mkv' stopped
+01:24:15.332: Output 'simple_file_output': stopping
+01:24:15.332: Output 'simple_file_output': Total frames output: 25332
+01:24:15.332: Output 'simple_file_output': Total drawn frames: 24419 (25349 attempted)
+01:24:15.332: Output 'simple_file_output': Number of lagged frames due to rendering lag/stalls: 930 (3.7%)
+01:24:15.332: ==== Recording Stop ================================================
+01:24:15.430: libfdk_aac encoder destroyed
+01:25:25.873: [obs-nvenc: 'simple_video_stream'] Not running on NVIDIA GPU, falling back to non-texture encoder
+01:25:25.975: [obs-nvenc: 'simple_video_stream'] settings:
+01:25:25.975: 	codec:        H264
+01:25:25.975: 	rate_control: CBR
+01:25:25.975: 	bitrate:      2500
+01:25:25.975: 	keyint:       250
+01:25:25.975: 	preset:       p5
+01:25:25.975: 	tuning:       hq
+01:25:25.975: 	multipass:    qres
+01:25:25.975: 	profile:      high
+01:25:25.975: 	width:        1280
+01:25:25.975: 	height:       720
+01:25:25.975: 	b-frames:     2
+01:25:25.975: 	b-ref-mode:   0
+01:25:25.975: 	lookahead:    true (8 frames)
+01:25:25.975: 	aq:           true
+01:25:25.975: 
+01:25:26.005: libfdk_aac encoder created
+01:25:26.005: libfdk_aac bitrate: 160, channels: 2
+01:25:26.007: ==== Recording Start ===============================================
+01:25:26.007: [ffmpeg muxer: 'simple_file_output'] Writing file '/home/kw92/2025-08-21 01-25-25.mkv'...
+01:37:05.829: [ffmpeg muxer: 'simple_file_output'] Output of file '/home/kw92/2025-08-21 01-25-25.mkv' stopped
+01:37:05.829: Output 'simple_file_output': stopping
+01:37:05.829: Output 'simple_file_output': Total frames output: 41971
+01:37:05.829: Output 'simple_file_output': Total drawn frames: 39549 (41989 attempted)
+01:37:05.829: Output 'simple_file_output': Number of lagged frames due to rendering lag/stalls: 2440 (5.8%)
+01:37:05.829: ==== Recording Stop ================================================
+01:37:05.927: libfdk_aac encoder destroyed
+01:39:44.313: [obs-nvenc: 'simple_video_stream'] Not running on NVIDIA GPU, falling back to non-texture encoder
+01:39:44.400: [obs-nvenc: 'simple_video_stream'] settings:
+01:39:44.400: 	codec:        H264
+01:39:44.400: 	rate_control: CBR
+01:39:44.400: 	bitrate:      2500
+01:39:44.400: 	keyint:       250
+01:39:44.400: 	preset:       p5
+01:39:44.400: 	tuning:       hq
+01:39:44.400: 	multipass:    qres
+01:39:44.400: 	profile:      high
+01:39:44.400: 	width:        1280
+01:39:44.400: 	height:       720
+01:39:44.400: 	b-frames:     2
+01:39:44.400: 	b-ref-mode:   0
+01:39:44.400: 	lookahead:    true (8 frames)
+01:39:44.400: 	aq:           true
+01:39:44.400: 
+01:39:44.423: libfdk_aac encoder created
+01:39:44.423: libfdk_aac bitrate: 160, channels: 2
+01:39:44.424: ==== Recording Start ===============================================
+01:39:44.424: [ffmpeg muxer: 'simple_file_output'] Writing file '/home/kw92/2025-08-21 01-39-44.mkv'...
+01:40:07.909: [ffmpeg muxer: 'simple_file_output'] Output of file '/home/kw92/2025-08-21 01-39-44.mkv' stopped
+01:40:07.909: Output 'simple_file_output': stopping
+01:40:07.909: Output 'simple_file_output': Total frames output: 1393
+01:40:07.909: Output 'simple_file_output': Total drawn frames: 1409
+01:40:07.910: ==== Recording Stop ================================================
+01:40:07.993: libfdk_aac encoder destroyed
+01:40:17.479: [obs-nvenc: 'simple_video_stream'] Not running on NVIDIA GPU, falling back to non-texture encoder
+01:40:17.566: [obs-nvenc: 'simple_video_stream'] settings:
+01:40:17.566: 	codec:        H264
+01:40:17.566: 	rate_control: CBR
+01:40:17.566: 	bitrate:      2500
+01:40:17.566: 	keyint:       250
+01:40:17.566: 	preset:       p5
+01:40:17.566: 	tuning:       hq
+01:40:17.566: 	multipass:    qres
+01:40:17.566: 	profile:      high
+01:40:17.566: 	width:        1280
+01:40:17.566: 	height:       720
+01:40:17.566: 	b-frames:     2
+01:40:17.566: 	b-ref-mode:   0
+01:40:17.566: 	lookahead:    true (8 frames)
+01:40:17.566: 	aq:           true
+01:40:17.566: 
+01:40:17.588: libfdk_aac encoder created
+01:40:17.588: libfdk_aac bitrate: 160, channels: 2
+01:40:17.589: ==== Recording Start ===============================================
+01:40:17.589: [ffmpeg muxer: 'simple_file_output'] Writing file '/home/kw92/2025-08-21 01-40-17.mkv'...
+01:41:43.227: [ffmpeg muxer: 'simple_file_output'] Output of file '/home/kw92/2025-08-21 01-40-17.mkv' stopped
+01:41:43.227: Output 'simple_file_output': stopping
+01:41:43.227: Output 'simple_file_output': Total frames output: 5122
+01:41:43.227: Output 'simple_file_output': Total drawn frames: 5138
+01:41:43.227: ==== Recording Stop ================================================
+01:41:43.314: libfdk_aac encoder destroyed
+01:41:58.589: [obs-nvenc: 'simple_video_stream'] Not running on NVIDIA GPU, falling back to non-texture encoder
+01:41:58.675: [obs-nvenc: 'simple_video_stream'] settings:
+01:41:58.675: 	codec:        H264
+01:41:58.675: 	rate_control: CBR
+01:41:58.675: 	bitrate:      2500
+01:41:58.675: 	keyint:       250
+01:41:58.675: 	preset:       p5
+01:41:58.675: 	tuning:       hq
+01:41:58.675: 	multipass:    qres
+01:41:58.675: 	profile:      high
+01:41:58.675: 	width:        1280
+01:41:58.675: 	height:       720
+01:41:58.675: 	b-frames:     2
+01:41:58.675: 	b-ref-mode:   0
+01:41:58.675: 	lookahead:    true (8 frames)
+01:41:58.675: 	aq:           true
+01:41:58.675: 
+01:41:58.697: libfdk_aac encoder created
+01:41:58.697: libfdk_aac bitrate: 160, channels: 2
+01:41:58.699: ==== Recording Start ===============================================
+01:41:58.699: [ffmpeg muxer: 'simple_file_output'] Writing file '/home/kw92/2025-08-21 01-41-58.mkv'...
+01:45:03.758: [ffmpeg muxer: 'simple_file_output'] Output of file '/home/kw92/2025-08-21 01-41-58.mkv' stopped
+01:45:03.758: Output 'simple_file_output': stopping
+01:45:03.758: Output 'simple_file_output': Total frames output: 11088
+01:45:03.758: Output 'simple_file_output': Total drawn frames: 11104
+01:45:03.759: ==== Recording Stop ================================================
+01:45:03.843: libfdk_aac encoder destroyed
+01:47:08.765: [obs-nvenc: 'simple_video_stream'] Not running on NVIDIA GPU, falling back to non-texture encoder
+01:47:08.851: [obs-nvenc: 'simple_video_stream'] settings:
+01:47:08.851: 	codec:        H264
+01:47:08.851: 	rate_control: CBR
+01:47:08.851: 	bitrate:      2500
+01:47:08.851: 	keyint:       250
+01:47:08.851: 	preset:       p5
+01:47:08.851: 	tuning:       hq
+01:47:08.851: 	multipass:    qres
+01:47:08.851: 	profile:      high
+01:47:08.851: 	width:        1280
+01:47:08.851: 	height:       720
+01:47:08.851: 	b-frames:     2
+01:47:08.851: 	b-ref-mode:   0
+01:47:08.851: 	lookahead:    true (8 frames)
+01:47:08.851: 	aq:           true
+01:47:08.851: 
+01:47:08.874: libfdk_aac encoder created
+01:47:08.874: libfdk_aac bitrate: 160, channels: 2
+01:47:08.875: ==== Recording Start ===============================================
+01:47:08.875: [ffmpeg muxer: 'simple_file_output'] Writing file '/home/kw92/2025-08-21 01-47-08.mkv'...
+01:48:54.225: [ffmpeg muxer: 'simple_file_output'] Output of file '/home/kw92/2025-08-21 01-47-08.mkv' stopped
+01:48:54.225: Output 'simple_file_output': stopping
+01:48:54.225: Output 'simple_file_output': Total frames output: 6305
+01:48:54.225: Output 'simple_file_output': Total drawn frames: 6321
+01:48:54.225: ==== Recording Stop ================================================
+01:48:54.311: libfdk_aac encoder destroyed
+01:49:50.616: [obs-nvenc: 'simple_video_stream'] Not running on NVIDIA GPU, falling back to non-texture encoder
+01:49:50.702: [obs-nvenc: 'simple_video_stream'] settings:
+01:49:50.702: 	codec:        H264
+01:49:50.702: 	rate_control: CBR
+01:49:50.702: 	bitrate:      2500
+01:49:50.702: 	keyint:       250
+01:49:50.702: 	preset:       p5
+01:49:50.702: 	tuning:       hq
+01:49:50.702: 	multipass:    qres
+01:49:50.702: 	profile:      high
+01:49:50.702: 	width:        1280
+01:49:50.702: 	height:       720
+01:49:50.702: 	b-frames:     2
+01:49:50.702: 	b-ref-mode:   0
+01:49:50.702: 	lookahead:    true (8 frames)
+01:49:50.702: 	aq:           true
+01:49:50.702: 
+01:49:50.725: libfdk_aac encoder created
+01:49:50.725: libfdk_aac bitrate: 160, channels: 2
+01:49:50.726: ==== Recording Start ===============================================
+01:49:50.726: [ffmpeg muxer: 'simple_file_output'] Writing file '/home/kw92/2025-08-21 01-49-50.mkv'...
+01:58:32.225: [ffmpeg muxer: 'simple_file_output'] Output of file '/home/kw92/2025-08-21 01-49-50.mkv' stopped
+01:58:32.225: Output 'simple_file_output': stopping
+01:58:32.225: Output 'simple_file_output': Total frames output: 31273
+01:58:32.225: Output 'simple_file_output': Total drawn frames: 31288 (31290 attempted)
+01:58:32.225: Output 'simple_file_output': Number of lagged frames due to rendering lag/stalls: 2 (0.0%)
+01:58:32.226: ==== Recording Stop ================================================
+01:58:32.312: libfdk_aac encoder destroyed

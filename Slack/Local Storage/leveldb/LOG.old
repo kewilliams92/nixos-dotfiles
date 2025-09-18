@@ -1,0 +1,27 @@
+2025/09/14-11:47:34.953 1537 Reusing MANIFEST /home/kw92/.config/Slack/Local Storage/leveldb/MANIFEST-000001
+2025/09/14-11:47:34.955 1537 Recovering log #456
+2025/09/14-11:47:34.956 1537 Reusing old log /home/kw92/.config/Slack/Local Storage/leveldb/000456.log 
+2025/09/14-11:48:34.961 1537 Level-0 table #460: started
+2025/09/14-11:48:34.967 1537 Level-0 table #460: 23610 bytes OK
+2025/09/14-11:48:34.969 1537 Delete type=0 #456
+2025/09/14-11:49:35.243 1538 Level-0 table #462: started
+2025/09/14-11:49:35.248 1538 Level-0 table #462: 16985 bytes OK
+2025/09/14-11:49:35.250 1538 Delete type=0 #459
+2025/09/14-11:49:35.250 1538 Compacting 4@0 + 1@1 files
+2025/09/14-11:49:35.252 1538 Generated table #463@0: 25 keys, 19469 bytes
+2025/09/14-11:49:35.252 1538 Compacted 4@0 + 1@1 files => 19469 bytes
+2025/09/14-11:49:35.254 1538 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/09/14-11:49:35.254 1538 Delete type=2 #457
+2025/09/14-11:49:35.254 1538 Delete type=2 #455
+2025/09/14-11:49:35.254 1538 Delete type=2 #453
+2025/09/14-11:49:35.255 1538 Delete type=2 #462
+2025/09/14-11:49:35.255 1538 Delete type=2 #460
+2025/09/14-11:50:35.243 1538 Level-0 table #465: started
+2025/09/14-11:50:35.245 1538 Level-0 table #465: 16812 bytes OK
+2025/09/14-11:50:35.247 1538 Delete type=0 #461
+2025/09/14-18:40:35.270 1538 Level-0 table #467: started
+2025/09/14-18:40:35.404 1538 Level-0 table #467: 7225 bytes OK
+2025/09/14-18:40:35.427 1538 Delete type=0 #464
+2025/09/15-02:40:43.955 1538 Level-0 table #469: started
+2025/09/15-02:40:43.964 1538 Level-0 table #469: 7215 bytes OK
+2025/09/15-02:40:43.966 1538 Delete type=0 #466

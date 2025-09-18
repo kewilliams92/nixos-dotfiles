@@ -1,0 +1,33 @@
+# python.toml (for python2/general python command)
+command = "python"
+
+[[match_err]]
+pattern = [
+    "no module named"
+]
+suggest = [
+'''
+# Try with python3
+python3 {{command[1:]}}
+''',
+'''
+pip install {{err::No module named ([^']+)}}
+''',
+'''
+pip3 install {{err::No module named ([^']+)}}
+'''
+]
+
+[[match_err]]
+pattern = [
+    "command not found"
+]
+suggest = [
+'''
+python3 {{command[1:]}}
+''',
+'''
+# Install Python
+sudo apt install python3
+'''
+]

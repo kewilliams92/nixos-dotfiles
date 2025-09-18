@@ -1,0 +1,131 @@
+# npm.totml
+command = "npm"
+
+[[match_err]]
+pattern = [
+    "eacces: permission denied"
+]
+suggest = [
+'''
+# Use npx to run without global install
+npx {{command[1:]}}
+''',
+'''
+# Install globally with user permissions
+npm install -g {{command[2]}} --prefix ~/.npm-global
+''',
+'''
+# Use sudo (not recommended)
+sudo {{command}}
+''',
+'''
+# Fix npm permissions
+mkdir ~/.npm-global && npm config set prefix '~/.npm-global'
+'''
+]
+
+[[match_err]]
+pattern = [
+    "no such file or directory, open 'package.json'"
+]
+suggest = [
+'''
+# Initialize npm project
+npm init
+''',
+'''
+# Initialize with defaults
+npm init -y
+''',
+'''
+# Check if you're in the right directory
+ls -la
+'''
+]
+
+[[match_err]]
+pattern = [
+    "404 not found"
+]
+suggest = [
+'''
+# Check package name spelling
+npm search {{command[2]}}
+''',
+'''
+# Try alternative package name
+npm install {{typo[2]({{shell(npm search {{command[2]}} --parseable | head -5 | cut -f1)}})}}
+''',
+'''
+# Check npm registry
+npm config get registry
+'''
+]
+
+[[match_err]]
+pattern = [
+    "peer dep missing"
+]
+suggest = [
+'''
+# Install peer dependencies
+npm install {{err::([a-zA-Z0-9-_@/]+)@}}
+''',
+'''
+# Install with --legacy-peer-deps
+npm install --legacy-peer-deps
+''',
+'''
+# Show peer dependency tree
+npm ls --depth=0
+'''
+]
+
+[[match_err]]
+pattern = [
+    "fund"
+]
+suggest = [
+'''
+# Disable funding messages
+npm config set fund false
+''',
+'''
+# Install without funding message
+npm install --no-fund
+'''
+]
+
+[[match_err]]
+pattern = [
+    "command not found"
+]
+suggest = [
+'''
+# Install Node.js and npm
+curl -fsSL https://deb.nodesource.com/setup_lts.x | sudo -E bash - && sudo apt-get install -y nodejs
+''',
+'''
+# Try with npx
+npx {{command[1:]}}
+'''
+]
+
+[[match_err]]
+pattern = [
+    "cannot resolve dependency"
+]
+suggest = [
+'''
+# Clear npm cache
+npm cache clean --force
+''',
+'''
+# Delete node_modules and reinstall
+rm -rf node_modules package-lock.json && npm install
+''',
+'''
+# Install with --legacy-peer-deps
+npm install --legacy-peer-deps
+'''
+]

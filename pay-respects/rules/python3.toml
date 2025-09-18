@@ -1,0 +1,67 @@
+# python3.toml
+command = "python3"
+
+[[match_err]]
+pattern = [
+    "no module named"
+]
+suggest = [
+'''
+pip3 install {{err::No module named '([^']+)'}}
+''',
+'''
+python3 -m pip install {{err::No module named '([^']+)'}}
+''',
+'''
+# Check if module is available with different name
+pip3 search {{err::No module named '([^']+)'}}
+'''
+]
+
+[[match_err]]
+pattern = [
+    "command not found"
+]
+suggest = [
+'''
+python {{command[1:]}}
+''',
+'''
+# Install Python 3 if not available
+sudo apt install python3
+'''
+]
+
+[[match_err]]
+pattern = [
+    "permission denied"
+]
+suggest = [
+'''
+#[executable(sudo), !cmd_contains(sudo)]
+sudo {{command}}
+''',
+'''
+# Use virtual environment instead
+python3 -m venv venv && source venv/bin/activate && {{command}}
+'''
+]
+
+[[match_err]]
+pattern = [
+    "no such file or directory"
+]
+suggest = [
+'''
+# Check if file exists with .py extension
+ls -la {{command[1]}}.py
+''',
+'''
+# Create the Python file
+touch {{command[1]}}.py
+''',
+'''
+# Search for similar Python files
+find . -name "*{{command[1]}}*.py" -type f
+'''
+]

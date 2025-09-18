@@ -1,0 +1,28 @@
+# ssh.toml
+command = "ssh"
+
+[[match_err]]
+pattern = [
+    "permission denied (publickey)"
+]
+suggest = [
+'''
+ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
+''',
+'''
+ssh-copy-id {{command[1]}}
+'''
+]
+
+[[match_err]]
+pattern = [
+    "connection refused"
+]
+suggest = [
+'''
+ping {{cmd::(\S+)}}
+''',
+'''
+ssh -p 2222 {{command[1:]}}
+'''
+]

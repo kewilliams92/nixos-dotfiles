@@ -1,0 +1,18 @@
+2025/09/17-22:13:17.621 1113f Reusing MANIFEST /home/kw92/.config/Slack/Local Storage/leveldb/MANIFEST-000001
+2025/09/17-22:13:17.625 1113f Recovering log #468
+2025/09/17-22:13:17.625 1113f Reusing old log /home/kw92/.config/Slack/Local Storage/leveldb/000468.log 
+2025/09/17-22:14:17.630 1113f Level-0 table #472: started
+2025/09/17-22:14:17.635 1113f Level-0 table #472: 22185 bytes OK
+2025/09/17-22:14:17.636 1113f Delete type=0 #468
+2025/09/17-22:14:17.637 1113f Compacting 4@0 + 1@1 files
+2025/09/17-22:14:17.638 1113f Generated table #473@0: 28 keys, 19733 bytes
+2025/09/17-22:14:17.638 1113f Compacted 4@0 + 1@1 files => 19733 bytes
+2025/09/17-22:14:17.639 1113f compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/09/17-22:14:17.640 1113f Delete type=2 #463
+2025/09/17-22:14:17.640 1113f Delete type=2 #467
+2025/09/17-22:14:17.640 1113f Delete type=2 #469
+2025/09/17-22:14:17.640 1113f Delete type=2 #472
+2025/09/17-22:14:17.640 1113f Delete type=2 #465
+2025/09/17-22:15:17.895 11140 Level-0 table #475: started
+2025/09/17-22:15:17.897 11140 Level-0 table #475: 16905 bytes OK
+2025/09/17-22:15:17.899 11140 Delete type=0 #471

@@ -1,0 +1,55 @@
+# yarn.toml
+command = "yarn"
+
+[[match_err]]
+pattern = [
+    "command not found"
+]
+suggest = [
+'''
+# Install yarn
+npm install -g yarn
+''',
+'''
+# Use npm instead
+npm {{select[1](install, add, run, start, build, test)}} {{command[2:]}}
+''',
+'''
+# Install yarn via package manager
+sudo apt install yarn
+'''
+]
+
+[[match_err]]
+pattern = [
+    "no such file or directory, open 'package.json'"
+]
+suggest = [
+'''
+# Initialize yarn project
+yarn init
+''',
+'''
+# Initialize with defaults
+yarn init -y
+''',
+'''
+# Use npm init instead
+npm init
+'''
+]
+
+[[match_err]]
+pattern = [
+    "no lockfile found"
+]
+suggest = [
+'''
+# Install dependencies
+yarn install
+''',
+'''
+# Use npm instead
+npm install
+'''
+]

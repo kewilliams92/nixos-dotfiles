@@ -1,0 +1,32 @@
+# npx.toml
+command = "npx"
+
+[[match_err]]
+pattern = [
+    "command not found"
+]
+suggest = [
+'''
+# npx comes with npm, install Node.js
+curl -fsSL https://deb.nodesource.com/setup_lts.x | sudo -E bash - && sudo apt-get install -y nodejs
+''',
+'''
+# Try with npm directly
+npm {{command[1:]}}
+'''
+]
+
+[[match_err]]
+pattern = [
+    "need to install the following packages"
+]
+suggest = [
+'''
+# Confirm installation
+y
+''',
+'''
+# Install globally first
+npm install -g {{command[1]}}
+'''
+]

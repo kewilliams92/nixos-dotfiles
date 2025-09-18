@@ -1,0 +1,38 @@
+# django-admin.toml
+command = "django-admin"
+
+[[match_err]]
+pattern = [
+    "command not found"
+]
+suggest = [
+'''
+# Install Django first
+pip3 install django
+''',
+'''
+# Use python -m django instead
+python3 -m django {{command[1:]}}
+''',
+'''
+# Try with .py extension
+python3 manage.py {{command[1:]}}
+'''
+]
+
+[[match_err]]
+pattern = [
+    "no such file or directory"
+]
+suggest = [
+'''
+#[cmd_contains(startproject)]
+# Create Django project
+django-admin startproject {{command[2]}}
+''',
+'''
+#[cmd_contains(startapp)]
+# Make sure you're in a Django project directory
+ls -la manage.py
+'''
+]

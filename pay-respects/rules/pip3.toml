@@ -1,0 +1,91 @@
+# pip3.toml
+command = "pip3"
+
+[[match_err]]
+pattern = [
+    "could not find a version that satisfies the requirement"
+]
+suggest = [
+'''
+# Check package name spelling
+pip3 search {{command[2]}}
+''',
+'''
+# Try with different package name
+pip3 install {{typo[2]({{shell(pip3 list | grep -i {{command[2]}} | cut -d' ' -f1)}})}}
+''',
+'''
+# Install with --pre flag for pre-release versions
+pip3 install --pre {{command[2:]}}
+'''
+]
+
+[[match_err]]
+pattern = [
+    "permission denied"
+]
+suggest = [
+'''
+# Install for user only
+pip3 install --user {{command[2:]}}
+''',
+'''
+# Use virtual environment
+python3 -m venv venv && source venv/bin/activate && pip3 install {{command[2:]}}
+''',
+'''
+#[executable(sudo), !cmd_contains(sudo)]
+sudo {{command}}
+'''
+]
+
+[[match_err]]
+pattern = [
+    "externally-managed-environment"
+]
+suggest = [
+'''
+# Use virtual environment (recommended)
+python3 -m venv venv && source venv/bin/activate && pip3 install {{command[2:]}}
+''',
+'''
+# Install for user only
+pip3 install --user {{command[2:]}}
+''',
+'''
+# Use pipx for applications
+pipx install {{command[2]}}
+'''
+]
+
+[[match_err]]
+pattern = [
+    "requirement already satisfied"
+]
+suggest = [
+'''
+# Upgrade the package
+pip3 install --upgrade {{command[2:]}}
+''',
+'''
+# Force reinstall
+pip3 install --force-reinstall {{command[2:]}}
+'''
+]
+
+[[match_err]]
+pattern = [
+    "command not found"
+]
+suggest = [
+'''
+pip {{command[1:]}}
+''',
+'''
+python3 -m pip {{command[1:]}}
+''',
+'''
+# Install pip3
+sudo apt install python3-pip
+'''
+]
